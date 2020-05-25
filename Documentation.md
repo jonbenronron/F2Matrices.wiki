@@ -3,6 +3,7 @@
 ```
 f2matrices.py   # Imports F2Polynomial class and functions from f2polynomial.py file
 f2polynomial.py
+f2smithNormalForm.py
 ```
 
 ## Class F2Matrix
