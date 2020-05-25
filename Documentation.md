@@ -226,7 +226,7 @@ f2polynomial.py
   return self ** power
   ```
   
-  ### Example:
+  ## Example:
   
   ```
   p = F2Polynomial((1, 2, 3, 4, 5, 6, 7))
